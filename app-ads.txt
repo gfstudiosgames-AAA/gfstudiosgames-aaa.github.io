@@ -1,0 +1,3 @@
+# Replace the publisher ID below after AdMob approves your account
+# (AdMob > Settings > Account information > Publisher ID), then delete the leading #.
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
